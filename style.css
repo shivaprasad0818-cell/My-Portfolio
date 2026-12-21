@@ -414,3 +414,22 @@ a.contact-card:hover .contact-value { color: var(--neon); text-shadow: 0 0 10px 
   .t-line { width: var(--w); }
   .t-cursor { opacity: 1; }
 }
+.resume-btn {
+    display: inline-block;
+    padding: 14px 28px;
+    background: #ff003c;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    border: 1px solid #ff003c;
+    border-radius: 6px;
+    transition: 0.3s ease;
+    box-shadow: 0 0 12px rgba(255, 0, 60, 0.4);
+}
+
+.resume-btn:hover {
+    background: transparent;
+    color: #ff003c;
+    box-shadow: 0 0 25px #ff003c;
+    transform: translateY(-3px);
+}
